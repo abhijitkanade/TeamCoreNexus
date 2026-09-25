@@ -1,0 +1,21 @@
+# created-by: streamlit-in-workspaces; skill-version=1.0.0
+definition_version: 2
+entities:
+  streamlit_app:
+    type: streamlit
+    identifier:
+      database: BANKING_RISK_COMPLIANCE
+      schema: REGULATORY
+      name: BANKING_RISK_COMPLIANCE_APP
+    title: banking-risk-compliance-app
+    query_warehouse: AI_DEV_WH
+    compute_pool: AJ_GALGHR_COMPUTE_POOL
+    run_mode: WarehouseOnly
+    execute_as: OWNER
+    main_file: streamlit_app.py
+    artifacts:
+      - pyproject.toml
+      - streamlit_app.py
+      - data_loader.py
+      - chatbot.py
+      - .streamlit/config.toml
